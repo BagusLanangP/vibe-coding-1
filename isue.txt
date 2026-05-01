@@ -1,0 +1,44 @@
+Buatkan issue.md yang berisi perencanaan untuk nanti di implementasikan oleh junior programmer atau ai model yang lebih murah
+
+Isi dari perencanaanya sebagai berikut:
+
+Buat table users dengan kolom:
+- id integer auto increment
+- name varchar
+- email
+- password
+- role
+- created_at
+- updated_at
+
+Lalu di lanjut membuat kan API untuk registrasi user baru
+
+dimana endpoint : POST /api/users
+
+Request Body:
+- name
+- email
+- password
+- role
+
+Response Body: {
+  "message": "User created successfully",
+  "data": {
+    "id": 1,
+    "name": "bagus",
+    "email": "[EMAIL_ADDRESS]",
+    "role": "user",
+    "created_at": "2022-01-01T00:00:00.000Z",
+    "updated_at": "2022-01-01T00:00:00.000Z"
+  }
+}
+
+lalu struktur foldernya di dalam scr
+- routes : ini berisi routing elysia.js
+- services : ini berisi logic bisnis aplikasi 
+
+Struktur file
+- routes : menggunakan format misal users.route.ts
+- services : menggunakan format misal users.service.ts
+
+Jelaskan tahapan yang harus dilakukan untuk mengimplementasikan fitur ini, anggap yang mengimplementasikan junior programmer atau AI yang lebih murah

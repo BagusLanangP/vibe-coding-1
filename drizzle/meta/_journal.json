@@ -8,6 +8,13 @@
       "when": 1777650012284,
       "tag": "0000_new_magik",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777651718533,
+      "tag": "0001_soft_miss_america",
+      "breakpoints": true
     }
   ]
 }
